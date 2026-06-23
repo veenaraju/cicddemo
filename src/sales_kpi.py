@@ -83,6 +83,6 @@ if __name__ == "__main__":
     print("=" * 30)
     print(f"Total Sales: ${total_sales():.2f}")
     print(f"Average Sales per Transaction: ${average_sales():.2f}")
-    print("\nSales by Category:")
+    print("\nSales by Categories:")
     for category, sales in sales_by_category().items():
         print(f"  {category}: ${sales:.2f}")
