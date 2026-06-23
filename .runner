@@ -1,0 +1,11 @@
+﻿{
+  "agentId": 2,
+  "agentName": "VEENAR",
+  "poolId": 1,
+  "poolName": "Default",
+  "serverUrl": "https://pipelinesghubeus4.actions.githubusercontent.com/P7a17L96KmPERgycdYbC5NsusJbwXR7uCf2kUqsdt9jUFSWNZ4/",
+  "gitHubUrl": "https://github.com/veenaraju/cicddemo",
+  "workFolder": "_work",
+  "useV2Flow": true,
+  "serverUrlV2": "https://broker.actions.githubusercontent.com/"
+}
